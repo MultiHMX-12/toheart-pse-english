@@ -4,7 +4,7 @@ English translation of ToHeart's 2003 All-Ages release on PC. Using FigMan57's d
 
 ## About the translation
 
-All honorifics have been restored. The stories, minigames and menus are all fully translated.
+All honorifics have been restored. The stories, minigames and menus are all fully translated. The opening is subtitled thanks to Xanth's work on the 1999 anime.
 
 ## Installation Instructions
 
