@@ -9,9 +9,11 @@ All honorifics have been restored. The stories, minigames and menus are all full
 ## Installation Instructions
 
 Head over to the Releases tab and grab the [Latest](https://github.com/MultiHMX-12/toheart-pse-english/releases/latest) available.
-Extract the files from the archive into your game folder and enjoy.
+Run the installer and enjoy.
 
 ## Credits
 
-* FigMan57's [toheart-pse-tools](https://github.com/figamin/toheart-pse-tools) repository for the tooling and initial reverse engineering work.
+* figamin's [toheart-pse-tools](https://github.com/figamin/toheart-pse-tools) repository for the tooling and initial reverse engineering work.
 * icey9527's [VNLocalization](https://github.com/icey9527/VNLocalization/tree/main) repository for a more updated toolset and documentation.
+
+Thorough licensing information is included in the [LICENSES](LICENSES.txt) file.
